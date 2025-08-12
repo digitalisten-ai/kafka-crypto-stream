@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.build/
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS system files
+.DS_Store
+
+# Environment variables
+.env
+
+# Streamlit cache
+.streamlit/
+
+# Kafka/Redpanda local data
+rp-data/
+
+# VS Code settings
+.vscode/

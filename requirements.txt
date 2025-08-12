@@ -1,0 +1,4 @@
+confluent-kafka==2.5.3
+requests==2.32.3
+streamlit==1.36.0
+# OBS: confluent-kafka kräver systembiblioteket librdkafka (installera via t.ex. `brew install librdkafka` på macOS eller `apt install librdkafka-dev` på Linux)
